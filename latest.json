@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-28T15:27:20.964Z",
+  "fetchedAt": "2026-11-29T15:29:23.487Z",
   "fixtures": [
     {
       "fid": "6946502",
@@ -12,30 +12,6 @@
       "opponent": "Kilshanvey Utd",
       "venue": "Kilconly",
       "competition": "GFA Women's Championship",
-      "comment": ""
-    },
-    {
-      "fid": "6972309",
-      "teamId": "380133",
-      "date": "2026-11-28",
-      "time": "12:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Kiltullagh B",
-      "venue": "Kiltullagh",
-      "competition": "GFA Boys U15 Division 4",
-      "comment": ""
-    },
-    {
-      "fid": "7032350",
-      "teamId": "284049",
-      "date": "2026-11-29",
-      "time": "10:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Tuam Celtic",
-      "venue": "Tuam Astro",
-      "competition": "GFA Girls U13 Div 1 Cup",
       "comment": ""
     },
     {
@@ -589,6 +565,30 @@
       "venue": "Carraroe Astro",
       "competition": "GFA Boys U18 Division 1",
       "comment": ""
+    },
+    {
+      "fid": "6950522",
+      "teamId": "235435",
+      "date": "2027-01-30",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Kinvara Utd",
+      "venue": "Kinvara",
+      "competition": "GFA Boys U13 Championship 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951780",
+      "teamId": "254053",
+      "date": "2027-01-30",
+      "time": "14:30",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Knocknacarra C",
+      "venue": "Cappagh Park",
+      "competition": "GFA Boys U15 Division 2",
+      "comment": "Home KO SAT 2:30PM"
     },
     {
       "fid": "6957209",

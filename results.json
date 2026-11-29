@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T15:27:20.964Z",
+  "updatedAt": "2026-11-29T15:29:23.487Z",
   "results": [
     {
       "fid": "6951014",
@@ -1213,6 +1213,30 @@
       "theirScore": 5,
       "venue": "Oranmore",
       "competition": "GFA Boys U15 Division 2"
+    },
+    {
+      "fid": "6972309",
+      "teamId": "380133",
+      "date": "2026-11-28",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Kiltullagh B",
+      "ourScore": 5,
+      "theirScore": 1,
+      "venue": "Kiltullagh",
+      "competition": "GFA Boys U15 Division 4"
+    },
+    {
+      "fid": "7032350",
+      "teamId": "284049",
+      "date": "2026-11-29",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Tuam Celtic",
+      "ourScore": 4,
+      "theirScore": 1,
+      "venue": "Tuam Astro",
+      "competition": "GFA Girls U13 Div 1 Cup"
     }
   ]
 }

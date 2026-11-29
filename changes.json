@@ -1,5 +1,46 @@
 [
   {
+    "checkedAt": "2026-11-29T15:29:23.487Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6950522",
+        "teamId": "235435",
+        "fixture": {
+          "fid": "6950522",
+          "teamId": "235435",
+          "date": "2027-01-30",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kinvara Utd",
+          "venue": "Kinvara",
+          "competition": "GFA Boys U13 Championship 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6951780",
+        "teamId": "254053",
+        "fixture": {
+          "fid": "6951780",
+          "teamId": "254053",
+          "date": "2027-01-30",
+          "time": "14:30",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Knocknacarra C",
+          "venue": "Cappagh Park",
+          "competition": "GFA Boys U15 Division 2",
+          "comment": "Home KO SAT 2:30PM"
+        },
+        "comment": "Home KO SAT 2:30PM"
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-11-28T15:27:20.964Z",
     "changes": [
       {
