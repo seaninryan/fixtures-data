@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T18:42:04.097Z",
+  "fetchedAt": "2026-11-30T19:03:19.852Z",
   "fixtures": [
     {
       "fid": "6946502",
@@ -615,6 +615,18 @@
       "comment": ""
     },
     {
+      "fid": "7050683",
+      "teamId": "284049",
+      "date": "2027-02-28",
+      "time": "00:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Knocknacarra B",
+      "venue": "TBC",
+      "competition": "GFA Girls U13 Div 1 Cup",
+      "comment": ""
+    },
+    {
       "fid": "6946524",
       "teamId": "379931",
       "date": "2027-03-07",
@@ -659,6 +671,18 @@
       "ourTeam": "Craughwell United",
       "opponent": "Bearna Na Forbacha",
       "venue": "Furbo",
+      "competition": "GFA Women's Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6946505",
+      "teamId": "379931",
+      "date": "2027-05-02",
+      "time": "14:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Ballinasloe Town",
+      "venue": "Craughwell",
       "competition": "GFA Women's Championship",
       "comment": ""
     }
