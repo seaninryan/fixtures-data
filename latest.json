@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T02:14:09.370Z",
+  "fetchedAt": "2026-12-02T08:02:58.993Z",
   "fixtures": [
-    {
-      "fid": "6946502",
-      "teamId": "379931",
-      "date": "2026-11-22",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Kilshanvey Utd",
-      "venue": "Kilconly",
-      "competition": "GFA Women's Championship",
-      "comment": ""
-    },
     {
       "fid": "6964462",
       "teamId": "234323",
@@ -747,5 +735,18 @@
       "comment": ""
     }
   ],
-  "awaiting": []
+  "awaiting": [
+    {
+      "fid": "6946502",
+      "teamId": "379931",
+      "date": "2026-11-22",
+      "time": "14:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Kilshanvey Utd",
+      "venue": "Kilconly",
+      "competition": "GFA Women's Championship",
+      "comment": ""
+    }
+  ]
 }
