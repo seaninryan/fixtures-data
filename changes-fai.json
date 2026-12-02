@@ -1,5 +1,62 @@
 [
   {
+    "checkedAt": "2026-12-02T02:14:09.370Z",
+    "changes": [
+      {
+        "type": "moved",
+        "fid": "fai:52871813",
+        "teamId": "fai:87946",
+        "fixture": {
+          "fid": "fai:52871813",
+          "teamId": "fai:87946",
+          "date": "2026-12-13",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "CUFC Reserves",
+          "opponent": "St Bernards  reserve",
+          "venue": "",
+          "competition": "Western Hygiene Supplies Mens Reserve League",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2026-12-06",
+          "time": "14:00"
+        },
+        "to": {
+          "date": "2026-12-13",
+          "time": "14:00"
+        }
+      },
+      {
+        "type": "moved",
+        "fid": "fai:52871817",
+        "teamId": "fai:87946",
+        "fixture": {
+          "fid": "fai:52871817",
+          "teamId": "fai:87946",
+          "date": "2027-01-17",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "CUFC Reserves",
+          "opponent": "Tuam Celtic - Reserves",
+          "venue": "Craughwell",
+          "competition": "Western Hygiene Supplies Mens Reserve League",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2027-01-10",
+          "time": "14:00"
+        },
+        "to": {
+          "date": "2027-01-17",
+          "time": "14:00"
+        }
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-11-24T17:37:20.588Z",
     "changes": [
       {

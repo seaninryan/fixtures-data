@@ -1,5 +1,171 @@
 [
   {
+    "checkedAt": "2026-12-02T02:14:09.370Z",
+    "changes": [
+      {
+        "type": "moved",
+        "fid": "6951030",
+        "teamId": "235380",
+        "fixture": {
+          "fid": "6951030",
+          "teamId": "235380",
+          "date": "2027-01-09",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Corrib Celtic",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U14 Championship 1",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2027-01-09",
+          "time": "14:00"
+        },
+        "to": {
+          "date": "2027-01-09",
+          "time": "12:00"
+        }
+      },
+      {
+        "type": "moved",
+        "fid": "6988147",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6988147",
+          "teamId": "235461",
+          "date": "2027-02-06",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Salthill Devon",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U12 Premier 1 and 2 Cup",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2026-12-05",
+          "time": "10:00"
+        },
+        "to": {
+          "date": "2027-02-06",
+          "time": "10:00"
+        }
+      },
+      {
+        "type": "added",
+        "fid": "6958972",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958972",
+          "teamId": "238174",
+          "date": "2026-12-20",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Coole FC",
+          "venue": "St Colmans Park",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6951336",
+        "teamId": "254061",
+        "fixture": {
+          "fid": "6951336",
+          "teamId": "254061",
+          "date": "2027-01-23",
+          "time": "12:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Colga C",
+          "venue": "Clarinbridge",
+          "competition": "GFA Boys U14 Division 4",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6956022",
+        "teamId": "238128",
+        "fixture": {
+          "fid": "6956022",
+          "teamId": "238128",
+          "date": "2027-02-14",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kilshanvey Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U18 Championship",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6956028",
+        "teamId": "238128",
+        "fixture": {
+          "fid": "6956028",
+          "teamId": "238128",
+          "date": "2027-02-28",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kinvara Utd",
+          "venue": "Kinvara",
+          "competition": "GFA Girls U18 Championship",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6956016",
+        "teamId": "238128",
+        "fixture": {
+          "fid": "6956016",
+          "teamId": "238128",
+          "date": "2027-03-28",
+          "time": "00:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Colga",
+          "venue": "Clarinbridge",
+          "competition": "GFA Girls U18 Championship",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "comment",
+        "fid": "6948836",
+        "teamId": "380288",
+        "fixture": {
+          "fid": "6948836",
+          "teamId": "380288",
+          "date": "2026-12-05",
+          "time": "14:30",
+          "isHome": false,
+          "ourTeam": "Craughwell United B",
+          "opponent": "St Bernards B",
+          "venue": "Abbeyknockmoy",
+          "competition": "GFA Boys U12 Division 3",
+          "comment": ""
+        },
+        "from": "Home KO SAT 3PM",
+        "to": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-11-30T19:03:19.852Z",
     "changes": [
       {

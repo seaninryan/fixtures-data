@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T19:03:19.852Z",
+  "fetchedAt": "2026-12-02T02:14:09.370Z",
   "fixtures": [
     {
       "fid": "fai:52871813",
       "teamId": "fai:87946",
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "time": "14:00",
       "isHome": false,
       "ourTeam": "CUFC Reserves",
@@ -41,7 +41,7 @@
     {
       "fid": "fai:52871817",
       "teamId": "fai:87946",
-      "date": "2027-01-10",
+      "date": "2027-01-17",
       "time": "14:00",
       "isHome": true,
       "ourTeam": "CUFC Reserves",
