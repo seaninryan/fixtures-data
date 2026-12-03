@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T08:02:58.993Z",
+  "fetchedAt": "2026-12-03T07:06:13.787Z",
   "fixtures": [
-    {
-      "fid": "6964462",
-      "teamId": "234323",
-      "date": "2026-12-01",
-      "time": "20:15",
-      "isHome": true,
-      "ourTeam": "Craughwell United",
-      "opponent": "Oughterard",
-      "venue": "Tuam Astro",
-      "competition": "GFA U21 Division 1",
-      "comment": "Note venue"
-    },
     {
       "fid": "7030719",
       "teamId": "254061",
@@ -185,14 +173,14 @@
     {
       "fid": "6964468",
       "teamId": "234323",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "time": "20:15",
       "isHome": false,
       "ourTeam": "Craughwell United",
       "opponent": "Renmore",
-      "venue": "Renmore",
+      "venue": "Tuam Astro",
       "competition": "GFA U21 Division 1",
-      "comment": ""
+      "comment": "Moved from 16/12 as agreed (2/12)"
     },
     {
       "fid": "6946095",
@@ -627,18 +615,6 @@
       "comment": ""
     },
     {
-      "fid": "6956022",
-      "teamId": "238128",
-      "date": "2027-02-14",
-      "time": "14:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United",
-      "opponent": "Kilshanvey Utd",
-      "venue": "Craughwell",
-      "competition": "GFA Girls U18 Championship",
-      "comment": ""
-    },
-    {
       "fid": "7050683",
       "teamId": "284049",
       "date": "2027-02-28",
@@ -672,6 +648,18 @@
       "opponent": "Corrib Rangers",
       "venue": "Craughwell",
       "competition": "GFA Women's Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6956022",
+      "teamId": "238128",
+      "date": "2027-03-14",
+      "time": "14:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Kilshanvey Utd",
+      "venue": "Craughwell",
+      "competition": "GFA Girls U18 Championship",
       "comment": ""
     },
     {

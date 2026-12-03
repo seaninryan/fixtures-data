@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T08:02:58.993Z",
+  "updatedAt": "2026-12-03T07:06:13.787Z",
   "results": [
     {
       "fid": "6951014",
@@ -790,7 +790,7 @@
       "ourTeam": "Craughwell United B",
       "opponent": "Kilshanvey Utd",
       "ourScore": 2,
-      "theirScore": 8,
+      "theirScore": 7,
       "venue": "Craughwell",
       "competition": "GFA Girls U12 Division 4..."
     },
@@ -838,7 +838,7 @@
       "ourTeam": "Craughwell United",
       "opponent": "Gort Utd",
       "ourScore": 1,
-      "theirScore": 7,
+      "theirScore": 5,
       "venue": "Craughwell",
       "competition": "GFA Girls U18 Championship"
     },
@@ -1273,6 +1273,18 @@
       "theirScore": 1,
       "venue": "Tuam Astro",
       "competition": "GFA Girls U13 Div 1 Cup"
+    },
+    {
+      "fid": "6964462",
+      "teamId": "234323",
+      "date": "2026-12-01",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Oughterard",
+      "ourScore": 3,
+      "theirScore": 0,
+      "venue": "Tuam Astro",
+      "competition": "GFA U21 Division 1"
     }
   ]
 }
