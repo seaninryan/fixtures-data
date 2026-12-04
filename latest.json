@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T07:06:13.787Z",
+  "fetchedAt": "2026-12-04T14:45:13.230Z",
   "fixtures": [
     {
       "fid": "7030719",
@@ -114,7 +114,7 @@
       "fid": "6951758",
       "teamId": "254053",
       "date": "2026-12-12",
-      "time": "12:00",
+      "time": "13:45",
       "isHome": false,
       "ourTeam": "Craughwell United",
       "opponent": "West Coast Utd",
@@ -459,6 +459,18 @@
       "comment": ""
     },
     {
+      "fid": "6946092",
+      "teamId": "235461",
+      "date": "2027-01-23",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Colga",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U12 Premier 2",
+      "comment": ""
+    },
+    {
       "fid": "6951336",
       "teamId": "254061",
       "date": "2027-01-23",
@@ -605,7 +617,7 @@
     {
       "fid": "6990934",
       "teamId": "238174",
-      "date": "2027-02-14",
+      "date": "2027-02-21",
       "time": "10:00",
       "isHome": true,
       "ourTeam": "Craughwell United",
