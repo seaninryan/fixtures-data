@@ -1,5 +1,48 @@
 [
   {
+    "checkedAt": "2026-12-05T15:32:37.935Z",
+    "changes": [
+      {
+        "type": "venue",
+        "fid": "6948836",
+        "teamId": "380288",
+        "fixture": {
+          "fid": "6948836",
+          "teamId": "380288",
+          "date": "2026-12-05",
+          "time": "14:30",
+          "isHome": false,
+          "ourTeam": "Craughwell United B",
+          "opponent": "St Bernards B",
+          "venue": "Abbeyknockmoy Astro",
+          "competition": "GFA Boys U12 Division 3",
+          "comment": ""
+        },
+        "comment": "",
+        "from": "Abbeyknockmoy",
+        "to": "Abbeyknockmoy Astro"
+      },
+      {
+        "type": "added",
+        "fid": "6948823",
+        "teamId": "380288",
+        "fixture": {
+          "fid": "6948823",
+          "teamId": "380288",
+          "date": "2027-01-23",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Salthill Devon C",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U12 Division 3",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-04T14:45:13.230Z",
     "changes": [
       {

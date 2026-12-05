@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:45:13.230Z",
+  "updatedAt": "2026-12-05T15:32:37.935Z",
   "results": [
     {
       "fid": "6951014",
@@ -1285,6 +1285,30 @@
       "theirScore": 0,
       "venue": "Tuam Astro",
       "competition": "GFA U21 Division 1"
+    },
+    {
+      "fid": "6982110",
+      "teamId": "235380",
+      "date": "2026-12-05",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Bearna Na Forbacha",
+      "ourScore": 2,
+      "theirScore": 3,
+      "venue": "Furbo",
+      "competition": "GFA Boys U14 Championship 1 Cup"
+    },
+    {
+      "fid": "7030719",
+      "teamId": "254061",
+      "date": "2026-12-05",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Salthill Devon C",
+      "ourScore": 5,
+      "theirScore": 7,
+      "venue": "NFP Park, Drom",
+      "competition": "GFA Boys U14 Division 4 Cup"
     }
   ]
 }

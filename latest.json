@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-04T14:45:13.230Z",
+  "fetchedAt": "2026-12-05T15:32:37.935Z",
   "fixtures": [
-    {
-      "fid": "7030719",
-      "teamId": "254061",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Salthill Devon C",
-      "venue": "NFP Park, Drom",
-      "competition": "GFA Boys U14 Division 4 Cup",
-      "comment": ""
-    },
-    {
-      "fid": "6982110",
-      "teamId": "235380",
-      "date": "2026-12-05",
-      "time": "12:30",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Bearna Na Forbacha",
-      "venue": "Furbo",
-      "competition": "GFA Boys U14 Championship 1 Cup",
-      "comment": "Home KO Sat 12:30pm"
-    },
     {
       "fid": "6948836",
       "teamId": "380288",
@@ -34,7 +10,7 @@
       "isHome": false,
       "ourTeam": "Craughwell United B",
       "opponent": "St Bernards B",
-      "venue": "Abbeyknockmoy",
+      "venue": "Abbeyknockmoy Astro",
       "competition": "GFA Boys U12 Division 3",
       "comment": ""
     },
@@ -468,6 +444,18 @@
       "opponent": "Colga",
       "venue": "Craughwell",
       "competition": "GFA Boys U12 Premier 2",
+      "comment": ""
+    },
+    {
+      "fid": "6948823",
+      "teamId": "380288",
+      "date": "2027-01-23",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Salthill Devon C",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U12 Division 3",
       "comment": ""
     },
     {
