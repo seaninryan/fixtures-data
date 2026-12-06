@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:32:37.935Z",
+  "updatedAt": "2026-12-06T15:35:52.581Z",
   "results": [
     {
       "fid": "6951014",
@@ -1287,6 +1287,18 @@
       "competition": "GFA U21 Division 1"
     },
     {
+      "fid": "6948836",
+      "teamId": "380288",
+      "date": "2026-12-05",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "St Bernards B",
+      "ourScore": 2,
+      "theirScore": 1,
+      "venue": "Abbeyknockmoy Astro",
+      "competition": "GFA Boys U12 Division 3"
+    },
+    {
       "fid": "6982110",
       "teamId": "235380",
       "date": "2026-12-05",
@@ -1309,6 +1321,42 @@
       "theirScore": 7,
       "venue": "NFP Park, Drom",
       "competition": "GFA Boys U14 Division 4 Cup"
+    },
+    {
+      "fid": "6952223",
+      "teamId": "235325",
+      "date": "2026-12-06",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Loughrea",
+      "ourScore": 3,
+      "theirScore": 3,
+      "venue": "Loughrea",
+      "competition": "GFA U16 Boys Division 1"
+    },
+    {
+      "fid": "6957830",
+      "teamId": "238155",
+      "date": "2026-12-06",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Bearna Na Forbacha B",
+      "ourScore": 4,
+      "theirScore": 2,
+      "venue": "Furbo",
+      "competition": "GFA Girls U14 Division 2"
+    },
+    {
+      "fid": "7027174",
+      "teamId": "238188",
+      "date": "2026-12-06",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Bearna Na Forbacha B",
+      "ourScore": 3,
+      "theirScore": 6,
+      "venue": "Craughwell",
+      "competition": "GFA Girls U12 Division 4..."
     }
   ]
 }

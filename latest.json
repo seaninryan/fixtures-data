@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-05T15:32:37.935Z",
+  "fetchedAt": "2026-12-06T15:35:52.581Z",
   "fixtures": [
-    {
-      "fid": "6948836",
-      "teamId": "380288",
-      "date": "2026-12-05",
-      "time": "14:30",
-      "isHome": false,
-      "ourTeam": "Craughwell United B",
-      "opponent": "St Bernards B",
-      "venue": "Abbeyknockmoy Astro",
-      "competition": "GFA Boys U12 Division 3",
-      "comment": ""
-    },
-    {
-      "fid": "6957830",
-      "teamId": "238155",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Bearna Na Forbacha B",
-      "venue": "Furbo",
-      "competition": "GFA Girls U14 Division 2",
-      "comment": "Home KO SUN 10AM"
-    },
-    {
-      "fid": "7027174",
-      "teamId": "238188",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Bearna Na Forbacha B",
-      "venue": "Craughwell",
-      "competition": "GFA Girls U12 Division 4...",
-      "comment": ""
-    },
-    {
-      "fid": "6952223",
-      "teamId": "235325",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Loughrea",
-      "venue": "Loughrea",
-      "competition": "GFA U16 Boys Division 1",
-      "comment": ""
-    },
     {
       "fid": "6957634",
       "teamId": "235299",
