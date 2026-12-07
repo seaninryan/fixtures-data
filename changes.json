@@ -1,5 +1,28 @@
 [
   {
+    "checkedAt": "2026-12-07T19:09:26.219Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6957632",
+        "teamId": "235299",
+        "fixture": {
+          "fid": "6957632",
+          "teamId": "235299",
+          "date": "2027-02-07",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Maree/Oranmore B",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U18 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-05T15:32:37.935Z",
     "changes": [
       {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:35:52.581Z",
+  "updatedAt": "2026-12-07T19:09:26.219Z",
   "results": [
     {
       "fid": "6951014",
@@ -1335,6 +1335,18 @@
       "competition": "GFA U16 Boys Division 1"
     },
     {
+      "fid": "6957634",
+      "teamId": "235299",
+      "date": "2026-12-06",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Galway Bohs",
+      "ourScore": 7,
+      "theirScore": 2,
+      "venue": "Craughwell",
+      "competition": "GFA Boys U18 Division 1"
+    },
+    {
       "fid": "6957830",
       "teamId": "238155",
       "date": "2026-12-06",
@@ -1357,6 +1369,18 @@
       "theirScore": 6,
       "venue": "Craughwell",
       "competition": "GFA Girls U12 Division 4..."
+    },
+    {
+      "fid": "7031236",
+      "teamId": "379931",
+      "date": "2026-12-06",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Ballinasloe Town",
+      "ourScore": 3,
+      "theirScore": 1,
+      "venue": "Ballinasloe",
+      "competition": "GFA Women's Championship & Div 1 Cup"
     }
   ]
 }

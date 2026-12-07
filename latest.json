@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-06T15:35:52.581Z",
+  "fetchedAt": "2026-12-07T19:09:26.219Z",
   "fixtures": [
-    {
-      "fid": "6957634",
-      "teamId": "235299",
-      "date": "2026-12-06",
-      "time": "14:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United",
-      "opponent": "Galway Bohs",
-      "venue": "Craughwell",
-      "competition": "GFA Boys U18 Division 1",
-      "comment": ""
-    },
-    {
-      "fid": "7031236",
-      "teamId": "379931",
-      "date": "2026-12-06",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Ballinasloe Town",
-      "venue": "Ballinasloe",
-      "competition": "GFA Women's Championship & Div 1 Cup",
-      "comment": ""
-    },
     {
       "fid": "6950530",
       "teamId": "235435",
@@ -555,6 +531,18 @@
       "comment": ""
     },
     {
+      "fid": "6957632",
+      "teamId": "235299",
+      "date": "2027-02-07",
+      "time": "14:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Maree/Oranmore B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U18 Division 1",
+      "comment": ""
+    },
+    {
       "fid": "6990934",
       "teamId": "238174",
       "date": "2027-02-21",
@@ -675,18 +663,5 @@
       "comment": ""
     }
   ],
-  "awaiting": [
-    {
-      "fid": "6946502",
-      "teamId": "379931",
-      "date": "2026-11-22",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Kilshanvey Utd",
-      "venue": "Kilconly",
-      "competition": "GFA Women's Championship",
-      "comment": ""
-    }
-  ]
+  "awaiting": []
 }
