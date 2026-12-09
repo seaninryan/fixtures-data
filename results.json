@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:14:27.287Z",
+  "updatedAt": "2026-12-09T20:48:18.527Z",
   "results": [
     {
       "fid": "6951014",
@@ -1381,6 +1381,18 @@
       "theirScore": 1,
       "venue": "Ballinasloe",
       "competition": "GFA Women's Championship & Div 1 Cup"
+    },
+    {
+      "fid": "6951758",
+      "teamId": "254053",
+      "date": "2026-12-12",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "West Coast Utd",
+      "ourScore": 0,
+      "theirScore": 3,
+      "venue": "Letterfrack",
+      "competition": "GFA Boys U15 Division 2"
     }
   ]
 }

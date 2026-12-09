@@ -1,5 +1,46 @@
 [
   {
+    "checkedAt": "2026-12-09T20:48:18.527Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "fai:52005206",
+        "teamId": "fai:61270",
+        "fixture": {
+          "fid": "fai:52005206",
+          "teamId": "fai:61270",
+          "date": "2027-01-09",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United Juniors",
+          "opponent": "Salthill Devon FC A",
+          "venue": "Craughwell",
+          "competition": "Western Hygiene Supplies Brod Trill Mens Premier League",
+          "comment": "POSTPONED"
+        },
+        "comment": "POSTPONED"
+      },
+      {
+        "type": "added",
+        "fid": "fai:52871824",
+        "teamId": "fai:87946",
+        "fixture": {
+          "fid": "fai:52871824",
+          "teamId": "fai:87946",
+          "date": "2027-01-31",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "CUFC Reserves",
+          "opponent": "Corrib Rangers FC",
+          "venue": "",
+          "competition": "Western Hygiene Supplies Mens Reserve League",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-02T02:14:09.370Z",
     "changes": [
       {

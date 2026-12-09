@@ -1,5 +1,556 @@
 [
   {
+    "checkedAt": "2026-12-09T20:48:18.527Z",
+    "changes": [
+      {
+        "type": "cancelled",
+        "fid": "6951758",
+        "teamId": "254053",
+        "fixture": {
+          "fid": "6951758",
+          "teamId": "254053",
+          "date": "2026-12-12",
+          "time": "13:45",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "West Coast Utd",
+          "venue": "Letterfrack",
+          "competition": "GFA Boys U15 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "moved",
+        "fid": "6951042",
+        "teamId": "235380",
+        "fixture": {
+          "fid": "6951042",
+          "teamId": "235380",
+          "date": "2026-12-19",
+          "time": "12:30",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "St Bernards",
+          "venue": "Abbeyknockmoy",
+          "competition": "GFA Boys U14 Championship 1",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2026-12-19",
+          "time": "12:00"
+        },
+        "to": {
+          "date": "2026-12-19",
+          "time": "12:30"
+        }
+      },
+      {
+        "type": "moved",
+        "fid": "7037776",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "7037776",
+          "teamId": "300398",
+          "date": "2027-01-23",
+          "time": "16:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "MacDara",
+          "venue": "Carnmore Astro",
+          "competition": "GFA Boys U17 Division 1 Cup",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2027-01-31",
+          "time": "14:00"
+        },
+        "to": {
+          "date": "2027-01-23",
+          "time": "16:00"
+        }
+      },
+      {
+        "type": "moved",
+        "fid": "6952934",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952934",
+          "teamId": "300398",
+          "date": "2027-02-14",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "MacDara",
+          "venue": "Carraroe Astro",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2027-01-31",
+          "time": "14:00"
+        },
+        "to": {
+          "date": "2027-02-14",
+          "time": "14:00"
+        }
+      },
+      {
+        "type": "added",
+        "fid": "6958975",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958975",
+          "teamId": "238174",
+          "date": "2027-01-10",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Colemanstown Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "7051826",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7051826",
+          "teamId": "238188",
+          "date": "2027-01-10",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Knocknacarra C",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958011",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958011",
+          "teamId": "284049",
+          "date": "2027-01-17",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Oughterard",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958980",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958980",
+          "teamId": "238174",
+          "date": "2027-01-24",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Tuam Celtic",
+          "venue": "Tuam",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "7051830",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7051830",
+          "teamId": "238188",
+          "date": "2027-01-24",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Loughrea B",
+          "venue": "Loughrea",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "7051835",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7051835",
+          "teamId": "238188",
+          "date": "2027-02-07",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Corrib Celtic B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957215",
+        "teamId": "283766",
+        "fixture": {
+          "fid": "6957215",
+          "teamId": "283766",
+          "date": "2027-02-07",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Knocknacarra B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U15 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957841",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957841",
+          "teamId": "238155",
+          "date": "2027-02-07",
+          "time": "12:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Tuam Celtic",
+          "venue": "Tuam",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958021",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958021",
+          "teamId": "284049",
+          "date": "2027-02-14",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Colemanstown Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957846",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957846",
+          "teamId": "238155",
+          "date": "2027-02-21",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Moyne Villa B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958028",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958028",
+          "teamId": "284049",
+          "date": "2027-02-28",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Tuam Celtic",
+          "venue": "Tuam",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958985",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958985",
+          "teamId": "238174",
+          "date": "2027-03-07",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Oughterard",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957850",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957850",
+          "teamId": "238155",
+          "date": "2027-03-07",
+          "time": "12:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Athenry B",
+          "venue": "Athenry",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958031",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958031",
+          "teamId": "284049",
+          "date": "2027-03-14",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Loughrea",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957213",
+        "teamId": "283766",
+        "fixture": {
+          "fid": "6957213",
+          "teamId": "283766",
+          "date": "2027-03-14",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Gort Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U15 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958987",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958987",
+          "teamId": "238174",
+          "date": "2027-03-21",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Coole FC",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "7051842",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7051842",
+          "teamId": "238188",
+          "date": "2027-03-21",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Salthill Devon C",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957854",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957854",
+          "teamId": "238155",
+          "date": "2027-03-21",
+          "time": "12:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Salthill Devon C",
+          "venue": "NFP Park, Drom",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958965",
+        "teamId": "238174",
+        "fixture": {
+          "fid": "6958965",
+          "teamId": "238174",
+          "date": "2027-04-04",
+          "time": "11:30",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Tuam Celtic",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 1",
+          "comment": "Tuam SFAI"
+        },
+        "comment": "Tuam SFAI"
+      },
+      {
+        "type": "added",
+        "fid": "6957858",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957858",
+          "teamId": "238155",
+          "date": "2027-04-04",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Bearna Na Forbacha B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958033",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958033",
+          "teamId": "284049",
+          "date": "2027-04-11",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Knocknacarra B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "7027168",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7027168",
+          "teamId": "238188",
+          "date": "2027-04-18",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Tuam B",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6957862",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957862",
+          "teamId": "238155",
+          "date": "2027-04-18",
+          "time": "12:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kilshanvey Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958039",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958039",
+          "teamId": "284049",
+          "date": "2027-04-25",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Oughterard",
+          "venue": "New Village",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6958043",
+        "teamId": "284049",
+        "fixture": {
+          "fid": "6958043",
+          "teamId": "284049",
+          "date": "2027-05-09",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Coole FC",
+          "venue": "TBC",
+          "competition": "GFA Girls U13 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-07T19:09:26.219Z",
     "changes": [
       {
