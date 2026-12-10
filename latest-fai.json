@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T20:48:18.527Z",
+  "fetchedAt": "2026-12-10T22:32:31.650Z",
   "fixtures": [
     {
       "fid": "fai:52871813",
@@ -12,7 +12,7 @@
       "opponent": "St Bernards  reserve",
       "venue": "",
       "competition": "Western Hygiene Supplies Mens Reserve League",
-      "comment": ""
+      "comment": "POSTPONED"
     },
     {
       "fid": "fai:52005193",
@@ -24,7 +24,7 @@
       "opponent": "Athenry FC Men’s Junior A",
       "venue": "Craughwell",
       "competition": "Western Hygiene Supplies Brod Trill Mens Premier League",
-      "comment": ""
+      "comment": "POSTPONED"
     },
     {
       "fid": "fai:52005183",

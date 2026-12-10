@@ -1,5 +1,48 @@
 [
   {
+    "checkedAt": "2026-12-10T22:32:31.650Z",
+    "changes": [
+      {
+        "type": "comment",
+        "fid": "fai:52871813",
+        "teamId": "fai:87946",
+        "fixture": {
+          "fid": "fai:52871813",
+          "teamId": "fai:87946",
+          "date": "2026-12-13",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "CUFC Reserves",
+          "opponent": "St Bernards  reserve",
+          "venue": "",
+          "competition": "Western Hygiene Supplies Mens Reserve League",
+          "comment": "POSTPONED"
+        },
+        "from": "",
+        "to": "POSTPONED"
+      },
+      {
+        "type": "comment",
+        "fid": "fai:52005193",
+        "teamId": "fai:61270",
+        "fixture": {
+          "fid": "fai:52005193",
+          "teamId": "fai:61270",
+          "date": "2026-12-20",
+          "time": "11:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United Juniors",
+          "opponent": "Athenry FC Men’s Junior A",
+          "venue": "Craughwell",
+          "competition": "Western Hygiene Supplies Brod Trill Mens Premier League",
+          "comment": "POSTPONED"
+        },
+        "from": "",
+        "to": "POSTPONED"
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-09T20:48:18.527Z",
     "changes": [
       {

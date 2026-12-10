@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T20:48:18.527Z",
+  "fetchedAt": "2026-12-10T22:32:31.650Z",
   "fixtures": [
     {
       "fid": "6950530",
@@ -135,18 +135,6 @@
       "comment": ""
     },
     {
-      "fid": "6952199",
-      "teamId": "235325",
-      "date": "2026-12-20",
-      "time": "11:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Salthill Devon B",
-      "venue": "NFP Park, Drom",
-      "competition": "GFA U16 Boys Division 1",
-      "comment": ""
-    },
-    {
       "fid": "6946485",
       "teamId": "379931",
       "date": "2026-12-20",
@@ -156,6 +144,18 @@
       "opponent": "Oughterard",
       "venue": "New Village",
       "competition": "GFA Women's Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6952199",
+      "teamId": "235325",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Salthill Devon B",
+      "venue": "NFP Park, Drom",
+      "competition": "GFA U16 Boys Division 1",
       "comment": ""
     },
     {
@@ -531,6 +531,18 @@
       "comment": "Home KO SAT 2:30PM"
     },
     {
+      "fid": "6958018",
+      "teamId": "284049",
+      "date": "2027-01-31",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Kinvara Utd",
+      "venue": "Kinvara",
+      "competition": "GFA Girls U13 Division 1",
+      "comment": ""
+    },
+    {
       "fid": "6957209",
       "teamId": "283766",
       "date": "2027-01-31",
@@ -552,6 +564,18 @@
       "opponent": "Salthill Devon",
       "venue": "Craughwell",
       "competition": "GFA Boys U12 Premier 1 and 2 Cup",
+      "comment": ""
+    },
+    {
+      "fid": "6958981",
+      "teamId": "238174",
+      "date": "2027-02-07",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Renmore",
+      "venue": "Renmore",
+      "competition": "GFA Girls U12 Division 1",
       "comment": ""
     },
     {
@@ -840,7 +864,7 @@
       "opponent": "Tuam Celtic",
       "venue": "Craughwell",
       "competition": "GFA Girls U12 Division 1",
-      "comment": "Tuam SFAI"
+      "comment": ""
     },
     {
       "fid": "6957858",
@@ -948,6 +972,18 @@
       "opponent": "Coole FC",
       "venue": "TBC",
       "competition": "GFA Girls U13 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6946502",
+      "teamId": "379931",
+      "date": "2027-05-16",
+      "time": "14:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Kilshanvey Utd",
+      "venue": "Kilconly",
+      "competition": "GFA Women's Championship",
       "comment": ""
     }
   ],
