@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:32:31.650Z",
+  "updatedAt": "2026-12-11T23:21:37.976Z",
   "results": [
     {
       "fid": "6951014",
@@ -1393,6 +1393,18 @@
       "theirScore": 3,
       "venue": "Letterfrack",
       "competition": "GFA Boys U15 Division 2"
+    },
+    {
+      "fid": "6956010",
+      "teamId": "238128",
+      "date": "2026-12-13",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Ballinasloe Town",
+      "ourScore": 0,
+      "theirScore": 3,
+      "venue": "Craughwell",
+      "competition": "GFA Girls U18 Championship"
     }
   ]
 }

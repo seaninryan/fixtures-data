@@ -1,5 +1,28 @@
 [
   {
+    "checkedAt": "2026-12-11T23:21:37.976Z",
+    "changes": [
+      {
+        "type": "cancelled",
+        "fid": "6956010",
+        "teamId": "238128",
+        "fixture": {
+          "fid": "6956010",
+          "teamId": "238128",
+          "date": "2026-12-13",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Ballinasloe Town",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U18 Championship",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-10T22:32:31.650Z",
     "changes": [
       {
