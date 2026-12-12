@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:21:37.976Z",
+  "updatedAt": "2026-12-12T22:02:15.847Z",
   "results": [
     {
       "fid": "6951014",
@@ -1381,6 +1381,18 @@
       "theirScore": 1,
       "venue": "Ballinasloe",
       "competition": "GFA Women's Championship & Div 1 Cup"
+    },
+    {
+      "fid": "6950530",
+      "teamId": "235435",
+      "date": "2026-12-12",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Cregmore/Claregalway",
+      "ourScore": 3,
+      "theirScore": 1,
+      "venue": "Cregmore",
+      "competition": "GFA Boys U13 Championship 1"
     },
     {
       "fid": "6951758",

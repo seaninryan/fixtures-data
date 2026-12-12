@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-11T23:21:37.976Z",
+  "fetchedAt": "2026-12-12T22:02:15.847Z",
   "fixtures": [
-    {
-      "fid": "6950530",
-      "teamId": "235435",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Cregmore/Claregalway",
-      "venue": "Cregmore",
-      "competition": "GFA Boys U13 Championship 1",
-      "comment": ""
-    },
     {
       "fid": "6958015",
       "teamId": "284049",
@@ -418,7 +406,7 @@
       "isHome": false,
       "ourTeam": "Craughwell United",
       "opponent": "MacDara",
-      "venue": "Carnmore Astro",
+      "venue": "Carraroe Astro",
       "competition": "GFA Boys U17 Division 1 Cup",
       "comment": ""
     },
