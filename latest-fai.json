@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-12T22:02:15.847Z",
+  "fetchedAt": "2026-12-13T21:25:22.866Z",
   "fixtures": [
-    {
-      "fid": "fai:52871813",
-      "teamId": "fai:87946",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "CUFC Reserves",
-      "opponent": "St Bernards  reserve",
-      "venue": "",
-      "competition": "Western Hygiene Supplies Mens Reserve League",
-      "comment": "POSTPONED"
-    },
     {
       "fid": "fai:52005193",
       "teamId": "fai:61270",
@@ -87,5 +75,18 @@
       "comment": ""
     }
   ],
-  "awaiting": []
+  "awaiting": [
+    {
+      "fid": "fai:52871813",
+      "teamId": "fai:87946",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "isHome": false,
+      "ourTeam": "CUFC Reserves",
+      "opponent": "St Bernards  reserve",
+      "venue": "",
+      "competition": "Western Hygiene Supplies Mens Reserve League",
+      "comment": "POSTPONED"
+    }
+  ]
 }

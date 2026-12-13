@@ -1,5 +1,28 @@
 [
   {
+    "checkedAt": "2026-12-13T21:25:22.866Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6988388",
+        "teamId": "235435",
+        "fixture": {
+          "fid": "6988388",
+          "teamId": "235435",
+          "date": "2027-02-13",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Corrib Rangers",
+          "venue": "Westside",
+          "competition": "GFA Boys U13 Championship 1 and 2 Cup",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-12T22:02:15.847Z",
     "changes": [
       {

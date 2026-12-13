@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:02:15.847Z",
+  "updatedAt": "2026-12-13T21:25:22.866Z",
   "results": [
     {
       "fid": "6951014",
@@ -1407,6 +1407,18 @@
       "competition": "GFA Boys U15 Division 2"
     },
     {
+      "fid": "6952926",
+      "teamId": "300398",
+      "date": "2026-12-13",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Moyne Villa B",
+      "ourScore": 5,
+      "theirScore": 3,
+      "venue": "Headford",
+      "competition": "GFA Boys U17 Division 1"
+    },
+    {
       "fid": "6956010",
       "teamId": "238128",
       "date": "2026-12-13",
@@ -1417,6 +1429,30 @@
       "theirScore": 3,
       "venue": "Craughwell",
       "competition": "GFA Girls U18 Championship"
+    },
+    {
+      "fid": "6957203",
+      "teamId": "283766",
+      "date": "2026-12-13",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "West Coast Utd",
+      "ourScore": 0,
+      "theirScore": 3,
+      "venue": "Craughwell",
+      "competition": "GFA Girls U15 Division 1"
+    },
+    {
+      "fid": "6958015",
+      "teamId": "284049",
+      "date": "2026-12-13",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Coole FC",
+      "ourScore": 0,
+      "theirScore": 5,
+      "venue": "Craughwell",
+      "competition": "GFA Girls U13 Division 1"
     }
   ]
 }
