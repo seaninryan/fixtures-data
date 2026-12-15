@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T21:25:22.866Z",
+  "fetchedAt": "2026-12-15T01:30:21.124Z",
   "fixtures": [
     {
       "fid": "6964468",
@@ -82,7 +82,7 @@
       "isHome": false,
       "ourTeam": "Craughwell United",
       "opponent": "Oughterard",
-      "venue": "New Village",
+      "venue": "New Village Astro",
       "competition": "GFA Women's Championship",
       "comment": ""
     },
@@ -622,7 +622,7 @@
       "isHome": true,
       "ourTeam": "Craughwell United",
       "opponent": "Salthill Devon B",
-      "venue": "TBC",
+      "venue": "Craughwell",
       "competition": "GFA Girls U12 Div 1 & 2 Cup",
       "comment": ""
     },

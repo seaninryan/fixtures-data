@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T21:25:22.866Z",
+  "fetchedAt": "2026-12-15T01:30:21.124Z",
   "fixtures": [
     {
       "fid": "fai:52005193",
@@ -72,6 +72,18 @@
       "opponent": "Corrib Rangers FC",
       "venue": "",
       "competition": "Western Hygiene Supplies Mens Reserve League",
+      "comment": ""
+    },
+    {
+      "fid": "fai:52005211",
+      "teamId": "fai:61270",
+      "date": "2027-02-06",
+      "time": "16:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United Juniors",
+      "opponent": "Mervue United FC Jun A",
+      "venue": "",
+      "competition": "Western Hygiene Supplies Brod Trill Mens Premier League",
       "comment": ""
     }
   ],
