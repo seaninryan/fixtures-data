@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-15T01:30:21.124Z",
+  "fetchedAt": "2026-12-16T02:15:18.560Z",
   "fixtures": [
-    {
-      "fid": "6964468",
-      "teamId": "234323",
-      "date": "2026-12-15",
-      "time": "20:15",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Renmore",
-      "venue": "Tuam Astro",
-      "competition": "GFA U21 Division 1",
-      "comment": "Moved from 16/12 as agreed (2/12)"
-    },
     {
       "fid": "6946095",
       "teamId": "235461",
@@ -121,18 +109,6 @@
       "venue": "TBC",
       "competition": "GFA U21 Division 1 Cup",
       "comment": ""
-    },
-    {
-      "fid": "6946086",
-      "teamId": "235461",
-      "date": "2027-01-09",
-      "time": "10:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Renmore",
-      "venue": "Renmore",
-      "competition": "GFA Boys U12 Premier 2",
-      "comment": "Note Venue"
     },
     {
       "fid": "6948808",
