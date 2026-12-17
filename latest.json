@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-16T17:08:27.853Z",
+  "fetchedAt": "2026-12-17T12:56:17.015Z",
   "fixtures": [
     {
       "fid": "6946095",
@@ -159,15 +159,15 @@
       "comment": ""
     },
     {
-      "fid": "7051826",
-      "teamId": "238188",
+      "fid": "6946510",
+      "teamId": "379931",
       "date": "2027-01-10",
-      "time": "10:00",
+      "time": "12:00",
       "isHome": true,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Knocknacarra C",
+      "ourTeam": "Craughwell United",
+      "opponent": "Bearna Na Forbacha",
       "venue": "Craughwell",
-      "competition": "GFA Girls U12 Division 4...",
+      "competition": "GFA Women's Championship",
       "comment": ""
     },
     {
@@ -183,15 +183,15 @@
       "comment": ""
     },
     {
-      "fid": "6946510",
-      "teamId": "379931",
+      "fid": "7051826",
+      "teamId": "238188",
       "date": "2027-01-10",
-      "time": "14:00",
+      "time": "12:30",
       "isHome": true,
-      "ourTeam": "Craughwell United",
-      "opponent": "Bearna Na Forbacha",
+      "ourTeam": "Craughwell United B",
+      "opponent": "Knocknacarra C",
       "venue": "Craughwell",
-      "competition": "GFA Women's Championship",
+      "competition": "GFA Girls U12 Division 4...",
       "comment": ""
     },
     {
