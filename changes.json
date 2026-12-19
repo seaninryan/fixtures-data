@@ -1,5 +1,28 @@
 [
   {
+    "checkedAt": "2026-12-19T11:57:20.541Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6946086",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946086",
+          "teamId": "235461",
+          "date": "2027-01-09",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Renmore",
+          "venue": "Renmore",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": "Note Venue"
+        },
+        "comment": "Note Venue"
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-17T12:56:17.015Z",
     "changes": [
       {
