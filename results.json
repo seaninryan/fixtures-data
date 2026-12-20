@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:06:05.126Z",
+  "updatedAt": "2026-12-20T20:44:36.839Z",
   "results": [
     {
       "fid": "6951014",
@@ -1486,7 +1486,7 @@
       "ourTeam": "Craughwell United B",
       "opponent": "Ballinasloe Town B",
       "ourScore": 0,
-      "theirScore": 9,
+      "theirScore": 5,
       "venue": "Craughwell",
       "competition": "GFA Boys U12 Division 3"
     },
@@ -1501,6 +1501,54 @@
       "theirScore": 1,
       "venue": "Abbeyknockmoy",
       "competition": "GFA Boys U14 Championship 1"
+    },
+    {
+      "fid": "6951332",
+      "teamId": "254061",
+      "date": "2026-12-19",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Salthill Devon C",
+      "ourScore": 3,
+      "theirScore": 4,
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Division 4"
+    },
+    {
+      "fid": "6946485",
+      "teamId": "379931",
+      "date": "2026-12-20",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Oughterard",
+      "ourScore": 0,
+      "theirScore": 1,
+      "venue": "New Village Astro",
+      "competition": "GFA Women's Championship"
+    },
+    {
+      "fid": "6952199",
+      "teamId": "235325",
+      "date": "2026-12-20",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Salthill Devon B",
+      "ourScore": 1,
+      "theirScore": 1,
+      "venue": "NFP Park, Drom",
+      "competition": "GFA U16 Boys Division 1"
+    },
+    {
+      "fid": "6958972",
+      "teamId": "238174",
+      "date": "2026-12-20",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Coole FC",
+      "ourScore": 2,
+      "theirScore": 2,
+      "venue": "St Colmans Park",
+      "competition": "GFA Girls U12 Division 1"
     }
   ]
 }

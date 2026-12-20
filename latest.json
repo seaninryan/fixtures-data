@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-20T12:06:05.126Z",
+  "fetchedAt": "2026-12-20T20:44:36.839Z",
   "fixtures": [
-    {
-      "fid": "6951332",
-      "teamId": "254061",
-      "date": "2026-12-19",
-      "time": "12:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Salthill Devon C",
-      "venue": "Craughwell",
-      "competition": "GFA Boys U14 Division 4",
-      "comment": ""
-    },
-    {
-      "fid": "6958972",
-      "teamId": "238174",
-      "date": "2026-12-20",
-      "time": "10:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Coole FC",
-      "venue": "St Colmans Park",
-      "competition": "GFA Girls U12 Division 1",
-      "comment": ""
-    },
-    {
-      "fid": "6946485",
-      "teamId": "379931",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Oughterard",
-      "venue": "New Village Astro",
-      "competition": "GFA Women's Championship",
-      "comment": ""
-    },
-    {
-      "fid": "6952199",
-      "teamId": "235325",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Salthill Devon B",
-      "venue": "NFP Park, Drom",
-      "competition": "GFA U16 Boys Division 1",
-      "comment": ""
-    },
     {
       "fid": "6957619",
       "teamId": "235299",
@@ -73,18 +25,6 @@
       "venue": "TBC",
       "competition": "GFA U21 Division 1 Cup",
       "comment": ""
-    },
-    {
-      "fid": "6946086",
-      "teamId": "235461",
-      "date": "2027-01-09",
-      "time": "10:00",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Renmore",
-      "venue": "Renmore",
-      "competition": "GFA Boys U12 Premier 2",
-      "comment": "Note Venue"
     },
     {
       "fid": "6948808",
