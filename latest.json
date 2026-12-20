@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-19T11:57:20.541Z",
+  "fetchedAt": "2026-12-20T12:06:05.126Z",
   "fixtures": [
-    {
-      "fid": "6946095",
-      "teamId": "235461",
-      "date": "2026-12-19",
-      "time": "10:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United",
-      "opponent": "Moyne Villa",
-      "venue": "Craughwell",
-      "competition": "GFA Boys U12 Premier 2",
-      "comment": ""
-    },
-    {
-      "fid": "6948819",
-      "teamId": "380288",
-      "date": "2026-12-19",
-      "time": "10:00",
-      "isHome": true,
-      "ourTeam": "Craughwell United B",
-      "opponent": "Ballinasloe Town B",
-      "venue": "Craughwell",
-      "competition": "GFA Boys U12 Division 3",
-      "comment": ""
-    },
     {
       "fid": "6951332",
       "teamId": "254061",
@@ -36,18 +12,6 @@
       "opponent": "Salthill Devon C",
       "venue": "Craughwell",
       "competition": "GFA Boys U14 Division 4",
-      "comment": ""
-    },
-    {
-      "fid": "6951042",
-      "teamId": "235380",
-      "date": "2026-12-19",
-      "time": "12:30",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "St Bernards",
-      "venue": "Abbeyknockmoy",
-      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
@@ -849,7 +813,7 @@
       "time": "10:00",
       "isHome": true,
       "ourTeam": "Craughwell United B",
-      "opponent": "Tuam B",
+      "opponent": "Tuam Celtic",
       "venue": "Craughwell",
       "competition": "GFA Girls U12 Division 4...",
       "comment": ""

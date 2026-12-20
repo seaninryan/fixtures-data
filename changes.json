@@ -1,5 +1,36 @@
 [
   {
+    "checkedAt": "2026-12-20T12:06:05.126Z",
+    "changes": [
+      {
+        "type": "opponent",
+        "fid": "7027168",
+        "teamId": "238188",
+        "fixture": {
+          "fid": "7027168",
+          "teamId": "238188",
+          "date": "2027-04-18",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United B",
+          "opponent": "Tuam Celtic",
+          "venue": "Craughwell",
+          "competition": "GFA Girls U12 Division 4...",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "opponent": "Tuam B",
+          "competition": "GFA Girls U12 Division 4..."
+        },
+        "to": {
+          "opponent": "Tuam Celtic",
+          "competition": "GFA Girls U12 Division 4..."
+        }
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-19T11:57:20.541Z",
     "changes": [
       {
