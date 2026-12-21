@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:44:36.839Z",
+  "updatedAt": "2026-12-21T15:04:18.693Z",
   "results": [
     {
       "fid": "6951014",
@@ -1537,6 +1537,18 @@
       "theirScore": 1,
       "venue": "NFP Park, Drom",
       "competition": "GFA U16 Boys Division 1"
+    },
+    {
+      "fid": "6957619",
+      "teamId": "235299",
+      "date": "2026-12-20",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Renmore",
+      "ourScore": 0,
+      "theirScore": 5,
+      "venue": "Renmore",
+      "competition": "GFA Boys U18 Division 1"
     },
     {
       "fid": "6958972",
