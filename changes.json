@@ -1,5 +1,100 @@
 [
   {
+    "checkedAt": "2026-12-27T13:07:26.918Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6952937",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952937",
+          "teamId": "300398",
+          "date": "2027-02-28",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Knocknacarra B",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952942",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952942",
+          "teamId": "300398",
+          "date": "2027-03-14",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Athenry B",
+          "venue": "Athenry",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952950",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952950",
+          "teamId": "300398",
+          "date": "2027-03-28",
+          "time": "14:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "St Bernards B",
+          "venue": "Abbeyknockmoy",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952944",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952944",
+          "teamId": "300398",
+          "date": "2027-04-11",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "East Galway Utd",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952954",
+        "teamId": "300398",
+        "fixture": {
+          "fid": "6952954",
+          "teamId": "300398",
+          "date": "2027-04-25",
+          "time": "14:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Moyne Villa B",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U17 Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-23T13:40:32.075Z",
     "changes": [
       {
