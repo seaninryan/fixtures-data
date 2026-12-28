@@ -1,5 +1,100 @@
 [
   {
+    "checkedAt": "2026-12-28T16:29:32.223Z",
+    "changes": [
+      {
+        "type": "added",
+        "fid": "6952211",
+        "teamId": "235325",
+        "fixture": {
+          "fid": "6952211",
+          "teamId": "235325",
+          "date": "2027-02-07",
+          "time": "11:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kinvara Utd",
+          "venue": "Craughwell",
+          "competition": "GFA U16 Boys Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952215",
+        "teamId": "235325",
+        "fixture": {
+          "fid": "6952215",
+          "teamId": "235325",
+          "date": "2027-02-21",
+          "time": "11:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Bearna Na Forbacha",
+          "venue": "Furbo",
+          "competition": "GFA U16 Boys Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952219",
+        "teamId": "235325",
+        "fixture": {
+          "fid": "6952219",
+          "teamId": "235325",
+          "date": "2027-03-07",
+          "time": "11:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Cregmore/Claregalway B",
+          "venue": "Craughwell",
+          "competition": "GFA U16 Boys Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952195",
+        "teamId": "235325",
+        "fixture": {
+          "fid": "6952195",
+          "teamId": "235325",
+          "date": "2027-03-21",
+          "time": "11:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Loughrea",
+          "venue": "Craughwell",
+          "competition": "GFA U16 Boys Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6952207",
+        "teamId": "235325",
+        "fixture": {
+          "fid": "6952207",
+          "teamId": "235325",
+          "date": "2027-04-04",
+          "time": "11:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Knocknacarra B",
+          "venue": "Cappagh Park",
+          "competition": "GFA U16 Boys Division 1",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-27T13:07:26.918Z",
     "changes": [
       {
