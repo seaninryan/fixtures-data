@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-28T16:29:32.223Z",
+  "fetchedAt": "2026-12-29T14:56:57.985Z",
   "fixtures": [
-    {
-      "fid": "6994459",
-      "teamId": "234323",
-      "date": "2027-01-06",
-      "time": "20:15",
-      "isHome": false,
-      "ourTeam": "Craughwell United",
-      "opponent": "Galway Hibs",
-      "venue": "TBC",
-      "competition": "GFA U21 Division 1 Cup",
-      "comment": ""
-    },
     {
       "fid": "6948808",
       "teamId": "380288",
@@ -180,6 +168,18 @@
       "opponent": "Corrib Rangers",
       "venue": "Westside",
       "competition": "GFA Girls U15 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6994459",
+      "teamId": "234323",
+      "date": "2027-01-17",
+      "time": "12:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Galway Hibs",
+      "venue": "Bohermore",
+      "competition": "GFA U21 Division 1 Cup",
       "comment": ""
     },
     {
@@ -543,6 +543,18 @@
       "comment": ""
     },
     {
+      "fid": "6951767",
+      "teamId": "254053",
+      "date": "2027-02-27",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Athenry B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U15 Division 2",
+      "comment": ""
+    },
+    {
       "fid": "7050683",
       "teamId": "284049",
       "date": "2027-02-28",
@@ -648,6 +660,18 @@
       "opponent": "East Galway Utd",
       "venue": "Kiltormer",
       "competition": "GFA Boys U18 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951772",
+      "teamId": "254053",
+      "date": "2027-03-13",
+      "time": "12:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Colemanstown Utd",
+      "venue": "Colemanstown",
+      "competition": "GFA Boys U15 Division 2",
       "comment": ""
     },
     {
@@ -843,6 +867,18 @@
       "comment": ""
     },
     {
+      "fid": "6951784",
+      "teamId": "254053",
+      "date": "2027-04-10",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Maree/Oranmore B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U15 Division 2",
+      "comment": ""
+    },
+    {
       "fid": "6958033",
       "teamId": "284049",
       "date": "2027-04-11",
@@ -900,6 +936,18 @@
       "opponent": "Bearna Na Forbacha",
       "venue": "Furbo",
       "competition": "GFA Women's Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6951786",
+      "teamId": "254053",
+      "date": "2027-04-24",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "West Coast Utd",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U15 Division 2",
       "comment": ""
     },
     {
