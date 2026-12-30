@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-29T14:56:57.985Z",
+  "fetchedAt": "2026-12-30T14:13:14.259Z",
   "fixtures": [
     {
       "fid": "6948808",
@@ -507,6 +507,30 @@
       "comment": ""
     },
     {
+      "fid": "6951045",
+      "teamId": "235380",
+      "date": "2027-02-20",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Salthill Devon B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Championship 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951343",
+      "teamId": "254061",
+      "date": "2027-02-20",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Ballinasloe Town C",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Division 4",
+      "comment": ""
+    },
+    {
       "fid": "6990934",
       "teamId": "238174",
       "date": "2027-02-21",
@@ -555,6 +579,18 @@
       "comment": ""
     },
     {
+      "fid": "6972330",
+      "teamId": "380133",
+      "date": "2027-02-27",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Renmore B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U15 Division 4",
+      "comment": ""
+    },
+    {
       "fid": "7050683",
       "teamId": "284049",
       "date": "2027-02-28",
@@ -600,6 +636,18 @@
       "opponent": "Kinvara Utd",
       "venue": "Kinvara",
       "competition": "GFA Girls U18 Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6951050",
+      "teamId": "235380",
+      "date": "2027-03-06",
+      "time": "12:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Athenry B",
+      "venue": "Athenry",
+      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
@@ -663,6 +711,18 @@
       "comment": ""
     },
     {
+      "fid": "6950525",
+      "teamId": "235435",
+      "date": "2027-03-13",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Bearna Na Forbacha",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U13 Championship 1",
+      "comment": ""
+    },
+    {
       "fid": "6951772",
       "teamId": "254053",
       "date": "2027-03-13",
@@ -720,6 +780,18 @@
       "opponent": "Kilshanvey Utd",
       "venue": "Craughwell",
       "competition": "GFA Girls U18 Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6951058",
+      "teamId": "235380",
+      "date": "2027-03-20",
+      "time": "12:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United",
+      "opponent": "Corrib Celtic",
+      "venue": "Annaghdown",
+      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
@@ -795,6 +867,30 @@
       "comment": ""
     },
     {
+      "fid": "6950527",
+      "teamId": "235435",
+      "date": "2027-03-27",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Corrib Rangers",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U13 Championship 1",
+      "comment": ""
+    },
+    {
+      "fid": "6972342",
+      "teamId": "380133",
+      "date": "2027-03-27",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Colga C",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U15 Division 4",
+      "comment": ""
+    },
+    {
       "fid": "6956016",
       "teamId": "238128",
       "date": "2027-03-28",
@@ -816,6 +912,18 @@
       "opponent": "St Bernards B",
       "venue": "Abbeyknockmoy",
       "competition": "GFA Boys U17 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951062",
+      "teamId": "235380",
+      "date": "2027-04-03",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Tuam Celtic",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
@@ -879,6 +987,18 @@
       "comment": ""
     },
     {
+      "fid": "6972347",
+      "teamId": "380133",
+      "date": "2027-04-10",
+      "time": "12:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Merlin Woods Sports Club B",
+      "venue": "Merlin Woods City Park",
+      "competition": "GFA Boys U15 Division 4",
+      "comment": ""
+    },
+    {
       "fid": "6958033",
       "teamId": "284049",
       "date": "2027-04-11",
@@ -900,6 +1020,18 @@
       "opponent": "East Galway Utd",
       "venue": "Craughwell",
       "competition": "GFA Boys U17 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951064",
+      "teamId": "235380",
+      "date": "2027-04-17",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Oughterard",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
@@ -972,6 +1104,18 @@
       "opponent": "Moyne Villa B",
       "venue": "Craughwell",
       "competition": "GFA Boys U17 Division 1",
+      "comment": ""
+    },
+    {
+      "fid": "6951053",
+      "teamId": "235380",
+      "date": "2027-05-01",
+      "time": "12:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United",
+      "opponent": "Bearna Na Forbacha",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U14 Championship 1",
       "comment": ""
     },
     {
