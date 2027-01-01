@@ -1,5 +1,152 @@
 [
   {
+    "checkedAt": "2027-01-01T14:53:36.947Z",
+    "changes": [
+      {
+        "type": "moved",
+        "fid": "6946510",
+        "teamId": "379931",
+        "fixture": {
+          "fid": "6946510",
+          "teamId": "379931",
+          "date": "2027-01-10",
+          "time": "11:30",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Bearna Na Forbacha",
+          "venue": "Craughwell",
+          "competition": "GFA Women's Championship",
+          "comment": ""
+        },
+        "comment": "",
+        "from": {
+          "date": "2027-01-10",
+          "time": "12:00"
+        },
+        "to": {
+          "date": "2027-01-10",
+          "time": "11:30"
+        }
+      },
+      {
+        "type": "moved",
+        "fid": "6957834",
+        "teamId": "238155",
+        "fixture": {
+          "fid": "6957834",
+          "teamId": "238155",
+          "date": "2027-01-15",
+          "time": "19:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Kilshanvey Utd",
+          "venue": "Kilconly",
+          "competition": "GFA Girls U14 Division 2",
+          "comment": "Moved from 10/1 as agreed (30/12)"
+        },
+        "comment": "Moved from 10/1 as agreed (30/12)",
+        "from": {
+          "date": "2027-01-10",
+          "time": "12:00"
+        },
+        "to": {
+          "date": "2027-01-15",
+          "time": "19:00"
+        }
+      },
+      {
+        "type": "added",
+        "fid": "6946086",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946086",
+          "teamId": "235461",
+          "date": "2027-02-20",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Renmore",
+          "venue": "Renmore",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6946101",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946101",
+          "teamId": "235461",
+          "date": "2027-04-03",
+          "time": "10:00",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Renmore",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6946105",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946105",
+          "teamId": "235461",
+          "date": "2027-04-06",
+          "time": "18:30",
+          "isHome": true,
+          "ourTeam": "Craughwell United",
+          "opponent": "Oughterard",
+          "venue": "Craughwell",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6946107",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946107",
+          "teamId": "235461",
+          "date": "2027-04-17",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Colga",
+          "venue": "Clarinbridge",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": ""
+        },
+        "comment": ""
+      },
+      {
+        "type": "added",
+        "fid": "6946110",
+        "teamId": "235461",
+        "fixture": {
+          "fid": "6946110",
+          "teamId": "235461",
+          "date": "2027-05-01",
+          "time": "10:00",
+          "isHome": false,
+          "ourTeam": "Craughwell United",
+          "opponent": "Moyne Villa",
+          "venue": "Headford",
+          "competition": "GFA Boys U12 Premier 2",
+          "comment": ""
+        },
+        "comment": ""
+      }
+    ]
+  },
+  {
     "checkedAt": "2026-12-30T14:13:14.259Z",
     "changes": [
       {
