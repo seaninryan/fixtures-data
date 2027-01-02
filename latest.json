@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2027-01-01T14:53:36.947Z",
+  "fetchedAt": "2027-01-02T13:36:17.045Z",
   "fixtures": [
     {
       "fid": "6948808",
@@ -375,6 +375,18 @@
       "comment": ""
     },
     {
+      "fid": "6948826",
+      "teamId": "380288",
+      "date": "2027-02-06",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Colga B",
+      "venue": "Clarinbridge",
+      "competition": "GFA Boys U12 Division 3",
+      "comment": ""
+    },
+    {
       "fid": "6988147",
       "teamId": "235461",
       "date": "2027-02-06",
@@ -519,6 +531,18 @@
       "comment": ""
     },
     {
+      "fid": "6948829",
+      "teamId": "380288",
+      "date": "2027-02-20",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Knocknacarra C",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U12 Division 3",
+      "comment": ""
+    },
+    {
       "fid": "6951045",
       "teamId": "235380",
       "date": "2027-02-20",
@@ -648,6 +672,18 @@
       "opponent": "Kinvara Utd",
       "venue": "Kinvara",
       "competition": "GFA Girls U18 Championship",
+      "comment": ""
+    },
+    {
+      "fid": "6948839",
+      "teamId": "380288",
+      "date": "2027-03-06",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Corofin Utd B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U12 Division 3",
       "comment": ""
     },
     {
@@ -795,6 +831,18 @@
       "comment": ""
     },
     {
+      "fid": "6948841",
+      "teamId": "380288",
+      "date": "2027-03-20",
+      "time": "10:00",
+      "isHome": true,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Renmore B",
+      "venue": "Craughwell",
+      "competition": "GFA Boys U12 Division 3",
+      "comment": ""
+    },
+    {
       "fid": "6951058",
       "teamId": "235380",
       "date": "2027-03-20",
@@ -939,6 +987,18 @@
       "comment": ""
     },
     {
+      "fid": "6948847",
+      "teamId": "380288",
+      "date": "2027-04-03",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Ballinasloe Town B",
+      "venue": "Balbriggan",
+      "competition": "GFA Boys U12 Division 3",
+      "comment": ""
+    },
+    {
       "fid": "6951062",
       "teamId": "235380",
       "date": "2027-04-03",
@@ -1068,6 +1128,18 @@
       "opponent": "Colga",
       "venue": "Clarinbridge",
       "competition": "GFA Boys U12 Premier 2",
+      "comment": ""
+    },
+    {
+      "fid": "6948851",
+      "teamId": "380288",
+      "date": "2027-04-17",
+      "time": "10:00",
+      "isHome": false,
+      "ourTeam": "Craughwell United B",
+      "opponent": "Salthill Devon C",
+      "venue": "NFP Park, Drom",
+      "competition": "GFA Boys U12 Division 3",
       "comment": ""
     },
     {
